@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>隐私政策</title>
+  <meta name="description" content="了解文字、照片、语音、文件和订阅信息的处理方式，以及如何停止录音、管理权限和删除记录。">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper:#fff; --ink:#102342; --body:#374c68; --quiet:#5c708a;
+      --blue:#1257ca; --rule:#e0e9f4; --tint:#f1f7ff; --accent:#337dfa;
+      --sky:linear-gradient(112deg,#f6faff 5%,#e9f3ff 61%,#dbf5ff);
+      --edge:clamp(20px,5vw,56px);
+      font:100%/1.82 system-ui,sans-serif;
+    }
+    * {box-sizing:border-box}
+    body,h1,h2,h3,p,dl,dd,ol,ul {margin:0}
+    body {background:var(--paper);color:var(--body);overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+    a {color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.25em}
+    a:hover {text-decoration-thickness:2px}
+    a:focus-visible {outline:3px solid var(--accent);outline-offset:4px;border-radius:4px}
+    .wrap {width:min(1072px,100% - var(--edge) * 2);margin-inline:auto}
+    header {background:var(--sky);border-bottom:1px solid var(--rule);overflow:hidden}
+    .cover {display:grid;grid-template-columns:1fr 36%;align-items:center;min-height:290px;padding-block:34px}
+    .stamp {color:var(--blue);font-size:.875rem;display:flex;align-items:center;gap:12px;letter-spacing:.03em}
+    .stamp::before {content:"";width:26px;height:3px;background:var(--accent);border-radius:8px}
+    h1,h2,h3,dt,strong {color:var(--ink);font-weight:650}
+    h1 {font-size:clamp(2.4rem,5vw,3.55rem);line-height:1.22;letter-spacing:.035em;margin:12px 0 16px}
+    .intro {font-size:1.075rem;max-width:34em;line-height:1.8}
+    .art {display:block;width:100%;max-width:360px;justify-self:end;grid-column:2;grid-row:1/3;overflow:visible}
+    .headline {align-self:end}
+    .intro {align-self:start}
+    .layout {display:grid;grid-template-columns:215px minmax(0,1fr);gap:clamp(42px,8vw,108px);align-items:start;padding-block:50px 60px}
+    nav {position:sticky;top:36px;font-size:.95rem}
+    nav h2 {font-size:.9rem;letter-spacing:.1em;color:var(--quiet);margin-bottom:14px}
+    nav ol {padding:0;list-style:none;border-left:1px solid var(--rule)}
+    nav a {display:flex;align-items:baseline;gap:13px;line-height:1.6;padding:11px 0 11px 18px;text-decoration:none;color:var(--body);border-left:2px solid transparent;margin-left:-1px}
+    nav span,.num {font:600 .81rem/1.45 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--blue);letter-spacing:.05em}
+    nav a:hover,nav a:focus-visible {color:var(--blue);border-color:var(--accent);background:var(--tint)}
+    main {min-width:0}
+    section {scroll-margin-block-start:24px}
+    section+section {margin-top:38px;border-top:1px solid var(--rule);padding-top:36px}
+    section h2 {display:flex;align-items:center;gap:14px;font-size:1.55rem;line-height:1.45;margin-bottom:20px;letter-spacing:.012em}
+    .num {display:inline-flex;justify-content:center;align-items:center;flex:none;width:36px;height:36px;border-radius:11px;background:var(--tint)}
+    section:target .num {background:var(--blue);color:var(--paper)}
+    h3 {font-size:1.05rem;margin:21px 0 5px}
+    p+p {margin-top:12px}
+    .rows>div {display:grid;grid-template-columns:8.1em minmax(0,1fr);gap:16px;padding:14px 0}
+    .rows>div:first-child {padding-top:2px}
+    .rows>div:last-child {padding-bottom:0}
+    .rows>div+div {border-top:1px solid var(--rule)}
+    .note {background:var(--tint);padding:16px 21px;border-radius:0 12px 12px 0;border-left:3px solid var(--accent);margin-top:20px}
+    .note strong {display:block;color:var(--blue);margin-bottom:3px}
+    .providers {margin:14px 0 16px;padding-left:1.25em}
+    .providers li {padding-left:4px}
+    .providers li+li {margin-top:9px}
+    .providers li::marker {color:var(--accent)}
+    footer {border-top:1px solid var(--rule);margin-top:38px;padding-top:21px;display:flex;align-items:center;justify-content:space-between;font-size:.9rem;gap:16px;color:var(--quiet)}
+    footer a {text-decoration:none;padding:8px 0}
+    @media (max-width:850px) {
+      .cover {min-height:242px;grid-template-columns:1fr 33%}
+      .layout {display:block;padding-block:26px 48px}
+      nav {position:static;border-bottom:1px solid var(--rule);padding-bottom:20px;margin-bottom:30px}
+      nav h2 {margin-bottom:6px}
+      nav ol {border:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}
+      nav a {padding:9px 0;margin:0;gap:8px;border:0;min-height:44px}
+      nav a:hover {background:none}
+    }
+    @media (max-width:640px) {
+      .cover {min-height:0;padding:24px 0 25px;grid-template-columns:1fr 35%;row-gap:12px}
+      .headline {align-self:center}
+      .stamp {font-size:.8rem;gap:8px;letter-spacing:0}
+      .stamp::before {width:17px}
+      h1 {margin:8px 0 3px;font-size:clamp(2.05rem,9vw,2.55rem)}
+      .art {grid-row:1;width:113%;margin-right:-5%}
+      .intro {grid-column:1/-1;font-size:1rem}
+      .layout {padding-top:20px}
+      nav ol {grid-template-columns:repeat(2,minmax(0,1fr))}
+      nav {font-size:.925rem;margin-bottom:26px;padding-bottom:14px}
+      nav span {font-size:.77rem}
+      section h2 {gap:10px;font-size:1.3rem;margin-bottom:15px}
+      section+section {margin-top:28px;padding-top:26px}
+      .num {width:31px;height:31px;border-radius:9px}
+      .rows>div {display:block;padding:13px 0}
+      dt {margin-bottom:4px}
+      .note {padding:14px 16px}
+    }
+    @media (max-width:359px) {
+      .stamp::before {display:none}
+      nav a {gap:5px;font-size:.86rem}
+      nav ol {column-gap:8px}
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {--paper:#0e1726;--ink:#f2f7ff;--body:#c6d4e7;--quiet:#a3b6d2;--blue:#8ebeff;--accent:#65aaff;--rule:#293b54;--tint:#182c47;--sky:linear-gradient(118deg,#111f36,#123469 72%,#0b4562)}
+    }
+    @media print {
+      @page {margin:17mm}
+      :root {color-scheme:light;--ink:#111;--body:#202020;--blue:#173d79;--quiet:#444;--paper:#fff;--sky:none;--rule:#ddd;--tint:#fff;font-size:10pt;line-height:1.6}
+      .wrap {width:100%}
+      nav,.art,footer a {display:none}
+      .cover,.layout {display:block;padding:0 0 12px;min-height:0}
+      h1 {font-size:23pt;margin:6px 0}
+      section h2 {margin:12px 0;break-after:avoid}
+      section+section {margin-top:13px;padding-top:4px}
+      .rows>div {padding:7px 0}
+      h3,dt {break-after:avoid}
+      .rows>div,.note,li {break-inside:avoid}
+      footer {margin-top:15px;padding-top:8px}
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap cover">
+      <div class="headline">
+        <p class="stamp"><time datetime="2026-12-18">更新于 2026 年 12 月 18 日</time></p>
+        <h1>隐私政策</h1>
+      </div>
+      <svg class="art" viewBox="0 0 360 224" fill="none" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="glass" x1="120" y1="25" x2="249" y2="183" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff"/><stop offset=".54" stop-color="#b4e8ff"/><stop offset="1" stop-color="#689fff"/>
+          </linearGradient>
+          <linearGradient id="face" x1="156" y1="47" x2="222" y2="181" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#4fceff"/><stop offset=".47" stop-color="#2783fc"/><stop offset="1" stop-color="#0643cc"/>
+          </linearGradient>
+          <linearGradient id="edge" x1="140" y1="36" x2="245" y2="202" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff"/><stop offset="1" stop-color="#c5e1ff"/>
+          </linearGradient>
+          <radialGradient id="floor"><stop stop-color="#1b65eb" stop-opacity=".24"/><stop offset="1" stop-color="#1b65eb" stop-opacity="0"/></radialGradient>
+          <path id="shape" d="M183 13Q190 9 197 13C220 27 244 36 266 40Q277 42 277 53V91Q277 162 198 205Q190 209 182 205Q103 162 103 91V53Q103 42 114 40C136 36 160 27 183 13Z"/>
+        </defs>
+        <ellipse cx="198" cy="205" rx="119" ry="17" fill="url(#floor)"/>
+        <g stroke="#4a9cf7" stroke-width="1">
+          <circle cx="190" cy="108" r="127" opacity=".14"/>
+          <circle cx="190" cy="108" r="151" stroke-dasharray="2 7" opacity=".32"/>
+          <ellipse cx="185" cy="111" rx="172" ry="56" transform="rotate(-18 185 111)" opacity=".29"/>
+        </g>
+        <g fill="#4a9cf7"><circle cx="54" cy="115" r="5"/><circle cx="302" cy="48" r="4"/><circle cx="319" cy="176" r="3"/></g>
+        <use href="#shape" transform="translate(7 5)" fill="#539aff" opacity=".6"/>
+        <use href="#shape" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+        <use href="#shape" transform="translate(28.5 16.2) scale(.85)" fill="url(#face)" stroke="#fff" stroke-opacity=".86" stroke-width="2"/>
+        <path d="M190 27C170 40 145 48 125 51Q116 52 116 62V94Q116 151 190 192Z" fill="#fff" opacity=".13"/>
+        <path d="M154 106L180 132L230 79" stroke="#0854d1" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".26" transform="translate(0 5)"/>
+        <path d="M154 106L180 132L230 79" stroke="white" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#fff" stroke="#fff" stroke-linecap="round" stroke-width="3">
+          <path d="M73 40V60M63 50H83M283 138V152M276 145H290"/>
+          <circle cx="77" cy="172" r="3"/><circle cx="298" cy="88" r="2"/>
+        </g>
+      </svg>
+      <p class="intro">使用本应用无需注册账号。翻译记录和多人录音保存在你的设备上。在线翻译时，应用会将相应的文字或语音发送至提供该功能的服务。</p>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <nav aria-label="页面目录">
+      <h2>目录</h2>
+      <ol>
+        <li><a href="#translation"><span>01</span>翻译与转录</a></li>
+        <li><a href="#keyboard"><span>02</span>语音键盘</a></li>
+        <li><a href="#subscription"><span>03</span>订阅与付款</a></li>
+        <li><a href="#services"><span>04</span>第三方服务</a></li>
+        <li><a href="#storage"><span>05</span>保存与删除</a></li>
+        <li><a href="#choices"><span>06</span>权限与个人权利</a></li>
+      </ol>
+    </nav>
+    <main>
+      <section id="translation">
+        <h2><span class="num">01</span>翻译与转录</h2>
+        <dl class="rows">
+          <div>
+            <dt>文字与听写</dt>
+            <dd>你输入或主动粘贴的文字会连同所选语言发送至在线文字服务。为实时显示译文，输入中的片段也可能被发送。使用听写时，系统语音识别服务会处理声音，识别出的文字再用于翻译。</dd>
+          </div>
+          <div>
+            <dt>拍照翻译</dt>
+            <dd>应用在设备上识别你拍摄或选择的图片。翻译时只发送识别出的文字和语言选项，不上传原图。图片中的姓名、地址等文字也可能被识别，请先遮挡不需要翻译的部分。</dd>
+          </div>
+          <div>
+            <dt>同传与多人转录</dt>
+            <dd>开始录音后，应用将麦克风音频和语言选项实时发送至语音服务，用于识别、转录与翻译。多人模式还会区分发言人，并在本机保存录音。在大字展示中开启语音翻译时，也会实时发送音频。</dd>
+          </div>
+          <div>
+            <dt>音频与视频</dt>
+            <dd>应用将你选择的音频文件上传至语音服务。选择视频时，应用先在本机提取音轨，只上传音轨进行转录和翻译。</dd>
+          </div>
+          <div>
+            <dt>文档翻译</dt>
+            <dd>应用先在本机提取所选文档中的文字，再分段发送至文字服务。原始文档不会作为附件上传到翻译服务。</dd>
+          </div>
+          <div>
+            <dt>智能摘要</dt>
+            <dd>只有在你选择生成摘要时，应用才会将相关转录文本发送至在线人工智能服务，用于提炼要点、决定和待办事项。</dd>
+          </div>
+        </dl>
+        <aside class="note"><strong>涉及他人信息时</strong>录音或上传包含他人信息的内容前，请先告知相关人员并取得必要的同意。尽量不要提交密码、验证码、完整证件号码或与翻译无关的敏感信息。</aside>
+      </section>
+      <section id="keyboard">
+        <h2><span class="num">02</span>语音键盘</h2>
+        <p>你需要在主应用中启动语音服务。主应用负责录音和在线翻译。<strong>切换到其他应用后，录音与翻译仍可继续。</strong>要停止录音，请返回语音键盘页面，轻点「结束语音服务」。</p>
+        <p>开启「允许完全访问」后，键盘扩展可通过设备上的共享存储读取本次会话的原文、译文和插入状态。你选择插入译文时，键盘会把译文写入当前输入框。键盘不读取输入框中原有的文字。</p>
+        <p>主应用收到插入确认后，会从待插入内容中移除已插入的部分。结束服务时会清理共享会话。已保存的翻译记录和已插入其他应用的文字需要分别管理。</p>
+      </section>
+      <section id="subscription">
+        <h2><span class="num">03</span>订阅与付款</h2>
+        <p>应用商店处理购买、续订和退款。本应用通过系统核验交易和试用资格，不接收你的银行卡号或支付密码。</p>
+        <p>为恢复权益和计算试用期内的每日语音用量，设备钥匙串会保存订阅状态、交易标识、到期时间和使用时长。设备还会缓存商品信息及相关状态。</p>
+        <p>订阅后台接收应用商店的交易通知，记录交易标识、套餐、价格、币种、优惠、续订及退款状态和相关时间，用于核对订阅变动及统计付费转化。这些通知不包含你的翻译内容或录音。</p>
+      </section>
+      <section id="services">
+        <h2><span class="num">04</span>第三方服务</h2>
+        <p>部分功能需要由第三方服务处理数据。应用通过加密连接发送请求，具体发送哪些信息取决于你使用的功能。</p>
+        <ul class="providers">
+          <li><strong>文字与摘要服务</strong>处理你输入的文字、从图片和文档中提取的文本，以及你选择用于生成摘要的转录内容。</li>
+          <li><strong>语音服务</strong>处理实时语音、导入的音频和视频音轨，生成转录及译文。</li>
+          <li><strong>系统听写服务</strong>将语音转换为文字。部分识别任务可能需要联网处理。</li>
+          <li><strong>支付与订阅服务</strong>处理购买、续订、退款和交易验证。云端存储服务用于保存订阅通知中的相关交易记录。</li>
+        </ul>
+        <p>服务方在处理请求时可能接触网络地址、请求时间、处理时长及错误信息，用于提供服务、排查故障和保障安全。</p>
+        <p>服务的处理地点可能与你所在的国家或地区不同。如果你不希望将相关内容发送给服务方，请勿在相应的在线功能中输入或导入这些内容。本应用不使用翻译内容投放个性化广告，也不进行跨应用广告跟踪。</p>
+      </section>
+      <section id="storage">
+        <h2><span class="num">05</span>保存与删除</h2>
+        <h3>设备上的记录</h3>
+        <p>翻译记录可能包含原文、译文、语言、时间、导入文件名和收藏状态。记录默认保存在本机，直到你将其删除。你可在「翻译记录」中查看和删除单条记录。单独删除记录后，对应的录音文件可能仍保留在设备上。</p>
+        <aside class="note"><strong>如何清理全部记录和录音</strong>在应用内打开「设置」，选择「清理本地数据」并确认。翻译记录、收藏和多人录音将被删除，此操作无法撤销。清理不会取消订阅或重置试用额度。</aside>
+        <h3>临时文件与在线处理</h3>
+        <p>处理照片、导入或导出文件时，设备可能产生临时副本，由系统管理。在线语音服务处理导入文件时会暂存音频和转录任务。无论任务完成、失败还是取消，只要服务方已返回文件或任务编号，应用就会请求删除相应内容。网络中断等情况可能导致删除请求未能送达。</p>
+        <p>各在线服务对请求内容、运行日志和备份的保存时间取决于服务类型、配置和适用的保留规则。订阅通知记录按对账、退款处理和履行法定义务的需要保留。清理本地数据不会同时删除这些记录。</p>
+        <h3>你主动保存或分享的内容</h3>
+        <p>保存到相册、复制到剪贴板、导出到文件或发送给其他应用的内容由相应系统或接收方管理。如需移除，请在保存或接收内容的位置另行删除。</p>
+      </section>
+      <section id="choices">
+        <h2><span class="num">06</span>权限与个人权利</h2>
+        <h3>管理设备权限</h3>
+        <p>麦克风用于语音输入和录音，语音识别权限用于听写，相机用于拍照，向相册添加照片的权限用于保存图片。只有你主动选择照片或文件时，应用才读取所选项目。</p>
+        <p>你可以从应用「设置」中的「系统权限」进入系统设置，调整相关授权。在系统「设置」的「通用」→「键盘」→「键盘」中，你还可以关闭完全访问或移除键盘。拒绝或撤回权限会影响对应功能，不会自动删除已有记录。</p>
+        <h3>查询、更正或删除信息</h3>
+        <p>如需查询、复制、更正或删除相关信息，撤回同意，或对本政策提出疑问，请通过应用下载页面的支持入口提交请求。请仅提供定位问题所需的信息，避免附上完整录音、证件或支付凭据。</p>
+        <h3>未成年人保护</h3>
+        <p>未成年人请在监护人的指导下阅读本政策。未满十四周岁者应先取得父母或其他监护人的同意。监护人如发现相关信息被不当提交，可通过上述渠道请求处理。</p>
+        <h3>政策更新</h3>
+        <p>信息处理方式发生变化时，本页将更新说明和日期。对于涉及个人权益的重大变更，将按适用要求进行提示，并在需要时重新征得同意。</p>
+      </section>
+      <footer>
+        <span>隐私政策</span>
+        <a href="#top">返回顶部 ↑</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
